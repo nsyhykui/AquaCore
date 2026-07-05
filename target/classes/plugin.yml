@@ -1,0 +1,15 @@
+name: AquaCore
+version: 0.0.1
+api-version: 1.21
+main: com.nsyhykui.aquacore.Main
+commands:
+  achello:
+    description: Test command
+  acheal:
+    description: Restore full health and food
+  acfeed:
+    description: Restore full food
+  acsethome:
+    description: Set your home location
+  achome:
+    description: Teleport to your home
