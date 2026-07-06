@@ -1,0 +1,106 @@
+# Rail templates
+# Available directions: forward, up, down, side
+# Available rail types: RAIL, POWERED_RAIL, DETECTOR_RAIL, ACTIVATOR_RAIL
+
+templates:
+  default:
+    rail: POWERED_RAIL
+    forward:
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+        - offset: [1, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [1, 1, 0]
+          material: TORCH
+          interval: 5
+    up:
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+        - offset: [1, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [1, 1, 0]
+          material: TORCH
+          interval: 5
+    down:
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+        - offset: [1, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [1, 1, 0]
+          material: TORCH
+          interval: 5
+    side:
+      rail: RAIL
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+
+  double:
+    rail: POWERED_RAIL
+    forward:
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+        - offset: [1, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [1, 1, 0]
+          material: TORCH
+          interval: 5
+        - offset: [3, -1, 0]
+          material: OAK_PLANKS
+        - offset: [4, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [4, 1, 0]
+          material: TORCH
+          interval: 5
+    up:
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+        - offset: [1, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [1, 1, 0]
+          material: TORCH
+          interval: 5
+        - offset: [3, -1, 0]
+          material: OAK_PLANKS
+        - offset: [4, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [4, 1, 0]
+          material: TORCH
+          interval: 5
+    down:
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+        - offset: [1, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [1, 1, 0]
+          material: TORCH
+          interval: 5
+        - offset: [3, -1, 0]
+          material: OAK_PLANKS
+        - offset: [4, 0, 0]
+          material: REDSTONE_BLOCK
+          interval: 5
+        - offset: [4, 1, 0]
+          material: TORCH
+          interval: 5
+    side:
+      rail: RAIL
+      decorations:
+        - offset: [0, -1, 0]
+          material: OAK_PLANKS
+        - offset: [3, -1, 0]
+          material: OAK_PLANKS

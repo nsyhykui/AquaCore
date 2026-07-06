@@ -1,0 +1,59 @@
+# Station templates
+# y=0: top layer (from your drawing)
+# y=-1: base layer (6x6 oak planks, auto-generated)
+
+default-station: default
+
+stations:
+  default:
+    size: 6
+    layout:
+      # Top layer (y=0)
+      - row: 0
+        blocks:
+          - [0, 0, 0, ACTIVATOR_RAIL]
+          - [1, 0, 0, REDSTONE_BLOCK]
+          - [2, 0, 0, AIR]
+          - [3, 0, 0, AIR]
+          - [4, 0, 0, AIR]
+          - [5, 0, 0, TORCH]
+      - row: 1
+        blocks:
+          - [0, 0, 1, ACTIVATOR_RAIL]
+          - [1, 0, 1, ACTIVATOR_RAIL]
+          - [2, 0, 1, TORCH]
+          - [3, 0, 1, RAIL]
+          - [4, 0, 1, RAIL]
+          - [5, 0, 1, AIR]
+      - row: 2
+        blocks:
+          - [0, 0, 2, ACTIVATOR_RAIL]
+          - [1, 0, 2, ACTIVATOR_RAIL]
+          - [2, 0, 2, AIR]
+          - [3, 0, 2, ACTIVATOR_RAIL]
+          - [4, 0, 2, ACTIVATOR_RAIL]
+          - [5, 0, 2, AIR]
+      - row: 3
+        blocks:
+          - [0, 0, 3, ACTIVATOR_RAIL]
+          - [1, 0, 3, ACTIVATOR_RAIL]
+          - [2, 0, 3, AIR]
+          - [3, 0, 3, ACTIVATOR_RAIL]
+          - [4, 0, 3, ACTIVATOR_RAIL]
+          - [5, 0, 3, AIR]
+      - row: 4
+        blocks:
+          - [0, 0, 4, RAIL]
+          - [1, 0, 4, RAIL]
+          - [2, 0, 4, TORCH]
+          - [3, 0, 4, ACTIVATOR_RAIL]
+          - [4, 0, 4, ACTIVATOR_RAIL]
+          - [5, 0, 4, AIR]
+      - row: 5
+        blocks:
+          - [0, 0, 5, TORCH]
+          - [1, 0, 5, AIR]
+          - [2, 0, 5, AIR]
+          - [3, 0, 5, REDSTONE_BLOCK]
+          - [4, 0, 5, ACTIVATOR_RAIL]
+          - [5, 0, 5, TORCH]

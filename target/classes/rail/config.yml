@@ -1,0 +1,4 @@
+# Rail building configuration
+default-template: default
+check-interval: 2
+log-placement: false

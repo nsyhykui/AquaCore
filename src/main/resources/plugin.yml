@@ -1,5 +1,5 @@
 name: AquaCore
-version: 0.0.1
+version: 0.1.0
 api-version: 1.21
 main: com.nsyhykui.aquacore.Main
 commands:
@@ -13,3 +13,6 @@ commands:
     description: Set your home location
   achome:
     description: Teleport to your home
+  rail:
+    description: Auto rail building and stations
+    usage: /rail <start|stop|template|status|station>
